@@ -1,0 +1,59 @@
+
+spring:
+  application:
+    name: smart-insure
+
+  mvc:
+    servlet:
+      path: /api
+
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/smart_insure_db}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 30
+      minimum-idle: 5
+
+  # Spring Boot 2.7.x 使用 spring.redis
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+    database: ${REDIS_DATABASE:1}
+    timeout: 5000ms
+    password: ${REDIS_PASSWORD}
+    lettuce:
+      pool:
+        max-idle: 8       # 最大空闲连接数
+        min-idle: 4       # 最小空闲连接数
+        max-active: 64    # 最大活跃连接数
+        max-wait: 3000ms  # 获取连接的最大等待时间
+
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
+
+server:
+  port: 8888
+  tomcat:
+    threads:
+      max: 300
+      min-spare: 20
+    accept-count: 200
+
+logging:
+  level:
+    com.wen: INFO
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+application:
+  title: "智保通"
+
+jwt:
+  secret: ${JWT_SECRET}
+  ttl: 7200000
