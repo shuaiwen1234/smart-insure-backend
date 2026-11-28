@@ -12,6 +12,7 @@ import lombok.Data;
 /**
  * 用户
  *
+ * @author a1472
  */
 @TableName(value = "users")
 @Data
@@ -36,7 +37,7 @@ public class User implements Serializable {
     /**
      * 用户密码(加密后的)
      */
-    private String userPassword;
+    private String passwordHash;
 
     /**
      * 用户展示名称

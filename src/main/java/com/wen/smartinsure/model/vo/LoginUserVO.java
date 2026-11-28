@@ -17,7 +17,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 public class LoginUserVO implements Serializable {
-    private String accessToken;
-    private User user;
+    private String access_token;
+    private UserVO userVO;
     private static final long serialVersionUID = 1L;
 }

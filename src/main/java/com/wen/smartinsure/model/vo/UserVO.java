@@ -7,7 +7,8 @@ import lombok.Data;
 /**
  * 用户视图（脱敏）
  *
- 
+ * @author a1472
+
  */
 @Data
 public class UserVO implements Serializable {
@@ -23,24 +24,17 @@ public class UserVO implements Serializable {
     private String userName;
 
     /**
-     * 用户头像
+     * 用户邮箱
      */
-    private String userAvatar;
+    private String email;
 
     /**
-     * 用户简介
+     * 用户的展示名称
      */
-    private String userProfile;
+    private String displayName;
 
-    /**
-     * 用户角色：user/admin/ban
-     */
-    private String userRole;
+    private String access_token;
 
-    /**
-     * 创建时间
-     */
-    private Date createTime;
 
     private static final long serialVersionUID = 1L;
 }
