@@ -1,4 +1,4 @@
-package com.wen.smartinsure.model.vo;
+package com.wen.smartinsure.model.vo.user;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

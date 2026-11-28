@@ -1,6 +1,6 @@
 package com.wen.smartinsure.utils;
 
-import com.wen.smartinsure.model.vo.UserVO;
+import com.wen.smartinsure.model.vo.user.UserVO;
 
 /**
  * @author a1472

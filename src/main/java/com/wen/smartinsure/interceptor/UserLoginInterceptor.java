@@ -4,7 +4,7 @@ import cn.hutool.core.util.StrUtil;
 import com.wen.smartinsure.common.ErrorCode;
 import com.wen.smartinsure.constant.UserLoginConstant;
 import com.wen.smartinsure.exception.BusinessException;
-import com.wen.smartinsure.model.vo.UserVO;
+import com.wen.smartinsure.model.vo.user.UserVO;
 import com.wen.smartinsure.utils.UserContext;
 import org.jetbrains.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Value;

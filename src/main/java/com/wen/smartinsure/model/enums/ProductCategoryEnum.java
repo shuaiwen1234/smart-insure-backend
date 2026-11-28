@@ -1,26 +1,26 @@
 package com.wen.smartinsure.model.enums;
 
+import org.apache.commons.lang3.ObjectUtils;
+
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
-import org.apache.commons.lang3.ObjectUtils;
 
-/**
- * 用户角色枚举
- *
- 
- */
-public enum UserRoleEnum {
+@SuppressWarnings("all")
+public enum ProductCategoryEnum {
 
-    USER("用户", "user"),
-    ADMIN("管理员", "admin"),
-    BAN("被封号", "ban");
+    YI_LIAO_XIAN("医疗险","medical"),
+    ZHONG_JI_XIAN("重疾险","critical_illness"),
+    YI_WAI_XIAN("意外险","accident"),
+    SHOU_XIAN("寿险","life");
+
+
+
 
     private final String text;
-
     private final String value;
 
-    UserRoleEnum(String text, String value) {
+    ProductCategoryEnum(String text, String value) {
         this.text = text;
         this.value = value;
     }
@@ -40,11 +40,11 @@ public enum UserRoleEnum {
      * @param value
      * @return
      */
-    public static UserRoleEnum getEnumByValue(String value) {
+    public static ProductCategoryEnum getEnumByValue(String value) {
         if (ObjectUtils.isEmpty(value)) {
             return null;
         }
-        for (UserRoleEnum anEnum : UserRoleEnum.values()) {
+        for (ProductCategoryEnum anEnum : ProductCategoryEnum.values()) {
             if (anEnum.value.equals(value)) {
                 return anEnum;
             }

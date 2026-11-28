@@ -1,9 +1,7 @@
-package com.wen.smartinsure.model.vo;
+package com.wen.smartinsure.model.vo.user;
 
 import java.io.Serializable;
-import java.util.Date;
 
-import com.wen.smartinsure.model.entity.User;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

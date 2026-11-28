@@ -3,9 +3,8 @@ package com.wen.smartinsure.service;
 import com.wen.smartinsure.common.BaseResponse;
 import com.wen.smartinsure.model.dto.UserLoginDTO;
 import com.wen.smartinsure.model.dto.UserRegisterDTO;
-import com.wen.smartinsure.model.vo.LoginUserVO;
-import com.wen.smartinsure.model.vo.UserRegisterVO;
-import com.wen.smartinsure.model.vo.UserVO;
+import com.wen.smartinsure.model.vo.user.LoginUserVO;
+import com.wen.smartinsure.model.vo.user.UserRegisterVO;
 
 /**
  * @author a1472
